@@ -1,1 +1,1 @@
-Welcome to the solver_dev_manual wiki!
+### [Getting started](https://github.com/i-RIC/solver_dev_manual/wiki/Getting-started)
